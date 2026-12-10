@@ -91,7 +91,7 @@ battery:subscribe("mouse.clicked", function(env)
 end)
 
 sbar.add("bracket", "widgets.battery.bracket", { battery.name }, {
-  background = { color = colors.bg1, border_width = 1, border_color = colors.purple_soft, corner_radius = 7 }
+  background = { color = colors.with_alpha(colors.black, 0.6), border_width = 1, border_color = colors.purple_soft, corner_radius = 7 }
 })
 
 sbar.add("item", "widgets.battery.padding", {
