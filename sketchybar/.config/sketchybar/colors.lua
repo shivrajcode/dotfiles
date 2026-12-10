@@ -12,6 +12,7 @@ return {
   purple_bg = 0xff4b3878,
   purple_soft = 0x99c39bf7,
   purple_focus = 0xffa855f7,
+  red_focus = 0xffff3030,
   grey = 0xff8c80aa,
   transparent = 0x00000000,
 
