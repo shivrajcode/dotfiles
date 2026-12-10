@@ -110,9 +110,8 @@ alias oc='opencode'
 
 
 #zoxide
-eval "$(zoxide init zsh)"export PATH="$HOME/.npm-global/bin:/usr/local/share/npm/bin:/usr/local/bin:$PATH"
-export PATH="$HOME/.npm-global/bin:/usr/local/bin:$PATH"
-export PATH="$HOME/.npm-global/bin:/usr/local/bin:$PATH"
+eval "$(zoxide init zsh)"
+export PATH="$HOME/.npm-global/bin:/usr/local/share/npm/bin:/usr/local/bin:$PATH"
 
 
 
