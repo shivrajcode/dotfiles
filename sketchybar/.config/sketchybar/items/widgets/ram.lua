@@ -41,7 +41,7 @@ ram:subscribe("mouse.clicked", function()
 end)
 
 sbar.add("bracket", "widgets.ram.bracket", { ram.name }, {
-  background = { color = colors.bg1, border_width = 1, border_color = colors.purple_soft, corner_radius = 7 }
+  background = { color = colors.with_alpha(colors.black, 0.6), border_width = 1, border_color = colors.purple_soft, corner_radius = 7 }
 })
 
 sbar.add("item", "widgets.ram.padding", {
