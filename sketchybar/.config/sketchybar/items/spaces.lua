@@ -18,14 +18,14 @@ for _, workspace_name in ipairs(workspace_names) do
       padding_left = 8,
       padding_right = 8,
       color = colors.grey,
-      highlight_color = colors.white,
+      highlight_color = colors.red,
     },
     label = {
       width = 0,
       padding_left = 0,
       padding_right = 0,
       color = colors.grey,
-      highlight_color = colors.white,
+      highlight_color = colors.red,
       font = "sketchybar-app-font:Regular:16.0",
       y_offset = -1,
     },
@@ -34,7 +34,7 @@ for _, workspace_name in ipairs(workspace_names) do
     padding_right = 2,
     padding_left = 2,
     background = {
-      color = colors.bg1,
+      color = colors.with_alpha(colors.black, 0.6),
       border_width = 0,
       height = 26,
       -- outer ring radius (7, set on the bracket below) minus the 2pt gap, so corners stay concentric
@@ -77,13 +77,13 @@ local function update_highlight(focused_workspace)
       icon = { highlight = selected, },
       label = { highlight = selected },
       background = {
-        color = selected and colors.purple_bg or colors.bg1,
+        color = colors.with_alpha(colors.black, 0.6),
       }
     })
     workspace_brackets[workspace_name]:set({
       background = {
-        border_color = selected and colors.purple or colors.purple_dim,
-        border_width = selected and 4 or 2,
+        border_color = selected and colors.purple_focus or colors.purple_dim,
+        border_width = 2,
         height = 30,
       }
     })
