@@ -34,7 +34,7 @@ inner.vertical = 12
 outer.left = 14
 outer.bottom = 10
 outer.right = 14
-outer.top = [{ monitor."Built-in Retina Display" = 12 }, 45]
+outer.top = [{ monitor."Built-in Retina Display" = 10 }, 45]
 
 
 # ---------- Main mode (Option = alt) ----------
@@ -159,6 +159,15 @@ run = 'move-node-to-workspace I'
 [[on-window-detected]]
 if.app-id = 'com.apple.iphonesimulator'
 run = ['move-node-to-workspace I', 'layout tiling']
+
+# Sign-in / auth popups (Google, Apple, Microsoft, GitHub, OAuth...) -> floating
+# Matches the window title, case-insensitive. Placed after the terminal/IDE
+# rules (so a terminal titled "login" still tiles) and before every other rule;
+# check-further-callbacks lets the app's own rule still pick its workspace.
+[[on-window-detected]]
+if = "test %{window-title} ~= '(sign[ -]?in|log[ -]?in|authenticat|authoriz|single sign-on|two-factor|2-step|verify it.s you|oauth)'"
+check-further-callbacks = true
+run = 'layout floating'
 
 # Browsers -> B
 [[on-window-detected]]
