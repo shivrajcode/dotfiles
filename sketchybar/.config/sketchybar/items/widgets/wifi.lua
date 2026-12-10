@@ -66,7 +66,7 @@ local wifi_bracket = sbar.add("bracket", "widgets.wifi.bracket", {
   wifi_up.name,
   wifi_down.name
 }, {
-  background = { color = colors.bg1, border_width = 1, border_color = colors.purple_soft, corner_radius = 7 },
+  background = { color = colors.with_alpha(colors.black, 0.6), border_width = 1, border_color = colors.purple_soft, corner_radius = 7 },
   popup = { align = "center", height = 30 }
 })
 
